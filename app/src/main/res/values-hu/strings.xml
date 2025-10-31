@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AlkFejlZH</string>
+    <string name="add_to_favorites">Mentés kedvencekhez</string>
+    <string name="remove_from_favorites">Törlés kedvencekből</string>
+</resources>
